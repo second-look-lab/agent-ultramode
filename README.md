@@ -1,7 +1,7 @@
 # ultra
 
 [![npm](https://img.shields.io/npm/v/agent-ultramode?logo=npm&color=cb3837)](https://www.npmjs.com/package/agent-ultramode)
-[![release](https://img.shields.io/github/v/release/maverick-tr/agent-ultramode?color=blue)](https://github.com/maverick-tr/agent-ultramode/releases)
+[![release](https://img.shields.io/github/v/release/second-look-lab/agent-ultramode?color=blue)](https://github.com/second-look-lab/agent-ultramode/releases)
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
 Took the [LLM-as-a-Verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier) paper (Kwok et al., 2026) and turned it into a simple `/ultra` command for coding agents.
@@ -128,13 +128,13 @@ Pick your agent. Each is one command, and each gives you the same native `/ultra
 
 ```sh
 mkdir -p ~/.claude/commands
-curl -fsSL https://raw.githubusercontent.com/maverick-tr/agent-ultramode/main/install/ultra.md -o ~/.claude/commands/ultra.md
+curl -fsSL https://raw.githubusercontent.com/second-look-lab/agent-ultramode/main/install/ultra.md -o ~/.claude/commands/ultra.md
 ```
 
 **Grok**
 
 ```sh
-grok plugin install maverick-tr/agent-ultramode --trust
+grok plugin install second-look-lab/agent-ultramode --trust
 ```
 
 **opencode**
@@ -158,7 +158,7 @@ On **Claude Code** and **Grok**, attempts run as parallel subagents in the host 
 **Claude Code, as a full plugin** (instead of the single file above):
 
 ```sh
-/plugin marketplace add maverick-tr/agent-ultramode
+/plugin marketplace add second-look-lab/agent-ultramode
 ```
 
 **opencode, pinning a specific model (optional).** To draft and verify with a model other than the session one:
@@ -295,4 +295,4 @@ Built for [opencode](https://opencode.ai). Zero heavy dependencies: opencode's b
 
 ## License and author
 
-MIT, by [maverick-tr](https://github.com/maverick-tr). Built on the method from [llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier) (Kwok et al., 2026). See [LICENSE](./LICENSE).
+MIT, by [second-look-lab](https://github.com/second-look-lab). Built on the method from [llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier) (Kwok et al., 2026). See [LICENSE](./LICENSE).
