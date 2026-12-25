@@ -13,7 +13,7 @@ Thanks for your interest in improving `agent-ultramode`. It is a small, focused 
 Node 18 or newer. Clone the repo; there is nothing to install for the CLI.
 
 ```sh
-git clone https://github.com/maverick-tr/agent-ultramode
+git clone https://github.com/second-look-lab/agent-ultramode
 cd agent-ultramode
 node cli.mjs --help
 ```

@@ -6,7 +6,7 @@ Only the latest published version of `agent-ultramode` is supported. Please upgr
 
 ## Reporting a vulnerability
 
-Please report security issues **privately**, not in a public issue. Use GitHub's private vulnerability reporting (the "Report a vulnerability" button under the repository's Security tab), or send a direct message to @maverick-tr on GitHub.
+Please report security issues **privately**, not in a public issue. Use GitHub's private vulnerability reporting (the "Report a vulnerability" button under the repository's Security tab), or send a direct message to @second-look-lab on GitHub.
 
 Include what you found, how to reproduce it, and the impact you expect. You will get an acknowledgement as soon as the maintainer sees it. This is a small open-source project maintained on a best-effort basis, so there is no formal response-time SLA.
 

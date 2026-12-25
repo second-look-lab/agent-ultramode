@@ -33,10 +33,10 @@
     "ultra"
   ],
   "license": "MIT",
-  "author": "maverick-tr (https://github.com/maverick-tr)",
+  "author": "second-look-lab (https://github.com/second-look-lab)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maverick-tr/agent-ultramode.git"
+    "url": "git+https://github.com/second-look-lab/agent-ultramode.git"
   },
   "devDependencies": {
     "@opencode-ai/plugin": "^1.0.153"

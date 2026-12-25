@@ -3,10 +3,10 @@
   "description": "ultra: best-of-N trajectories with a reasoned verifier and guided repair. /ultra runs N isolated attempts in parallel, picks the strongest with a skeptical verifier, then runs one guided repair pass that is kept only if it is better. Works in Grok and Claude Code.",
   "version": "0.2.0",
   "author": {
-    "name": "maverick-tr"
+    "name": "second-look-lab"
   },
-  "homepage": "https://github.com/maverick-tr/agent-ultramode",
-  "repository": "https://github.com/maverick-tr/agent-ultramode",
+  "homepage": "https://github.com/second-look-lab/agent-ultramode",
+  "repository": "https://github.com/second-look-lab/agent-ultramode",
   "license": "MIT",
   "keywords": [
     "ultra",

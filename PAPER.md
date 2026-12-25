@@ -1,6 +1,6 @@
 # Verify, Then Repair: Model-Agnostic Best-of-N for Coding Agents, Past the Selection Ceiling
 
-**maverick-tr** · [github.com/maverick-tr/agent-ultramode](https://github.com/maverick-tr/agent-ultramode)
+**second-look-lab** · [github.com/second-look-lab/agent-ultramode](https://github.com/second-look-lab/agent-ultramode)
 
 *agent-ultramode ("ultra") v2 technical report.*
 
